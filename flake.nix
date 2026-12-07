@@ -19,7 +19,10 @@
       packages = forAllSystems (
         system:
         let
-          pkgs = nixpkgs.legacyPackages.${system};
+          pkgs = import nixpkgs {
+            inherit system;
+            config.allowUnfree = true;
+          };
         in
         {
           wlogout-icons = pkgs.callPackage ./pkgs/data/wlogout-icons/icons { };
