@@ -11,11 +11,11 @@
 }:
 stdenvNoCC.mkDerivation (finalAttrs: {
   pname = "robocode";
-  version = "1.11.2";
+  version = "1.13.0";
 
   src = fetchurl {
     url = "https://github.com/robo-code/robocode/releases/download/v${finalAttrs.version}/robocode-${finalAttrs.version}-setup.jar";
-    hash = "sha256-5zX5tXNoQMF+gy74I4381FfDH3mximM/gZIpan1l/Sc=";
+    hash = "sha256-jFq12AjEtxoH9qn5pwi/jqeeQ7TxHjRwWQtta7WCbgE=";
   };
 
   nativeBuildInputs = [
