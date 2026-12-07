@@ -25,6 +25,8 @@
           wlogout-icons = pkgs.callPackage ./pkgs/data/wlogout-icons/icons { };
           sddm-theme = pkgs.callPackage ./pkgs/data/sddm-themes/homeless { };
           chevron = pkgs.callPackage ./pkgs/data/chevron/chevron { };
+          claude-desktop = pkgs.callPackage ./pkgs/apps/claude-desktop { };
+          robocode = pkgs.callPackage ./pkgs/apps/robocode { };
         }
       );
     };
