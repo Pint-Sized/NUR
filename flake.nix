@@ -29,7 +29,8 @@
           sddm-theme = pkgs.callPackage ./pkgs/data/sddm-themes/homeless { };
           chevron = pkgs.callPackage ./pkgs/data/chevron/chevron { };
           claude-desktop = pkgs.callPackage ./pkgs/apps/claude-desktop { };
-          robocode = pkgs.callPackage ./pkgs/apps/robocode { };
+          codex-desktop = pkgs.callPackage ./pkgs/apps/codex-desktop { };
+          robocode =pkgs.callPackage ./pkgs/apps/robocode { };
         }
       );
     };
